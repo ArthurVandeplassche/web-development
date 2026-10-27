@@ -10,8 +10,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="CSS File" />
         <option value="HTML File" />
+        <option value="CSS File" />
       </list>
     </option>
   </component>
@@ -74,7 +74,8 @@
       <workItem from="1791205475180" duration="1246000" />
       <workItem from="1791300242365" duration="10156000" />
       <workItem from="1791912985026" duration="13374000" />
-      <workItem from="1792531346847" duration="2976000" />
+      <workItem from="1792531346847" duration="11589000" />
+      <workItem from="1793130197672" duration="2058000" />
     </task>
     <servers />
   </component>
