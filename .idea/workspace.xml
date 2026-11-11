@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="6eacea0d-f04b-4e15-a95a-2cde60ed142a" name="Changes" comment="" />
+    <list default="true" id="6eacea0d-f04b-4e15-a95a-2cde60ed142a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_3/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_3/stylesheet/stylesheet.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_4/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_4/stylesheet/stylesheet.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_5/images/background.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_5/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_5/stylesheet/stylesheet.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_6/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 6/opdracht_6/stylesheets/stylesheet.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labo 2/oefening_9/voorbeeld headings.html" beforeDir="false" afterPath="$PROJECT_DIR$/labo 2/oefening_9/voorbeeld headings.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -23,6 +35,9 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3K0noi8UY9VVVfk1CqijSCRoJDO" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -38,7 +53,7 @@
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/arthu/OneDrive - Hogeschool VIVES/Documenten/GitHub/web development/labo 3/opdracht 11&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/arthu/OneDrive - Hogeschool VIVES/Documenten/GitHub/web development/labo 2/oefening_9&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
     &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
@@ -48,9 +63,12 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 2\oefening_9" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 3\opdracht 11" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 6\opdracht_5\images" />
+      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 6\demo\box" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 4\oefening-1\pages\interesses\images" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 4\oefening-1\pages\interesses" />
     </key>
@@ -75,7 +93,8 @@
       <workItem from="1791300242365" duration="10156000" />
       <workItem from="1791912985026" duration="13374000" />
       <workItem from="1792531346847" duration="11589000" />
-      <workItem from="1793130197672" duration="2058000" />
+      <workItem from="1793130197672" duration="10184000" />
+      <workItem from="1794329519794" duration="4737000" />
     </task>
     <servers />
   </component>

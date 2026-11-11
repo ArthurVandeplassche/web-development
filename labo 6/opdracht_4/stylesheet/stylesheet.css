@@ -1,0 +1,21 @@
+body {
+    font-family: verdana;
+    font-size: 1.1em;
+    background-color: silver;
+    color: darkblue;
+}
+
+h1 {
+    font-variant: small-caps;
+    background-color: red;
+    padding: 10px;
+}
+
+a:hover {
+    border: 2px solid;
+
+}
+
+.stippeltjesrand {
+    border: 1px dotted #00008b;
+}

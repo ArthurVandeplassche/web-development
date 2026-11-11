@@ -1,0 +1,12 @@
+ul.checklist {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul.checklist li::before {
+    content: "☐ ";
+}
+
+ul.checklist li.checked::before {
+    content: "☑ ";
+}

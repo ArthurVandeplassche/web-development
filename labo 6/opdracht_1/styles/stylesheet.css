@@ -1,0 +1,7 @@
+li{
+    Display: inline-block;
+    Width: 150px;
+}
+Li >a{
+    Color: red;
+}

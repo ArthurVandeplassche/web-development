@@ -1,0 +1,9 @@
+a {
+    background-image: url("https://picsum.photos/200 ");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 16px 16px;
+    padding-left: 20px;
+    text-decoration: underline;
+    color: #00008b;
+}
