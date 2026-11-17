@@ -1,0 +1,80 @@
+section>header {
+    background: url("../images/header.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    padding: 40px 20px;
+}
+section {
+    width: 95%;
+    margin: auto;
+}
+
+
+body {
+    margin: 0;
+    padding: 20px 0;
+    color: #333;
+}
+
+section > header h1 {
+    margin: 0;
+    font-size: 2.5em;
+
+}
+
+nav {
+    background-color: dimgrey;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: lightgreen;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+
+article {
+    border-bottom: 1px solid;
+    padding: 20px 0;
+    background-color: lightgray;
+    margin-bottom: 20px;
+}
+
+article:last-of-type {
+    border-bottom: none;
+}
+
+article h2 {
+    color: #2d4a22;
+    margin-top: 0;
+    border-bottom: 2px solid;
+    display: inline-block;
+    padding-bottom: 3px;
+}
+
+article p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+article footer a {
+    color: blue;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+article footer a:hover {
+    text-decoration: underline;
+}
+
+/* Footer van de pagina */
+section > footer {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #dddddd;
+    font-size: 0.9em;
+    color: #666666;
+}

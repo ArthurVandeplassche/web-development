@@ -1,0 +1,29 @@
+table {
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+
+.maand {
+    background-color: rgb(170, 170, 200);
+}
+
+.dagen {
+    color: rgb(200, 190, 240);
+    background-color: rgb(35, 37, 70);
+}
+
+td {
+    border: 1px dotted black;
+}
+
+.andere-maand {
+    color: grey;
+}
+
+td:first-child, td:last-child {
+    background-color: rgb(255, 220, 220);
+}
+
+td.feestdag {
+    background-color: rgb(250, 120, 120);
+}
