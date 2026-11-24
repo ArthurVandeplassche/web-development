@@ -12,8 +12,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -43,7 +43,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "javascript.preferred.runtime.type.id": "node",
-    "last_opened_file_path": "C:/Users/arthu/OneDrive - Hogeschool VIVES/Documenten/GitHub/web development/labo 7/opdracht_1_2",
+    "last_opened_file_path": "C:/Users/arthu/OneDrive - Hogeschool VIVES/Documenten/GitHub/web development/labo 8/opdracht_lorem_ipsum_2",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
@@ -53,16 +53,17 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 8\opdracht_lorem_ipsum_2" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1_2" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 2\oefening_9" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 3\opdracht 11" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 8\opdracht_cocktail_bar\stylesheet" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1_2" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1\images" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 6\opdracht_5\images" />
-      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 6\demo\box" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -87,7 +88,7 @@
       <workItem from="1792531346847" duration="11589000" />
       <workItem from="1793130197672" duration="10184000" />
       <workItem from="1794329519794" duration="5633000" />
-      <workItem from="1794945011651" duration="5116000" />
+      <workItem from="1794945011651" duration="17637000" />
     </task>
     <servers />
   </component>

@@ -1,0 +1,15 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.kolommen {
+    overflow: hidden;
+}
+
+section {
+    float: left;
+    width: 50%;
+    padding: 10px;
+    border: 1px solid black;
+}
