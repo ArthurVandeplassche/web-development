@@ -1,0 +1,10 @@
+body{}
+
+#top{
+    height:200px;
+    text-align:center;
+    background:url("../images/bgsky3.jpg");
+    background-size: cover;
+    position: relative;
+    color: darkblue;
+}

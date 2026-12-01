@@ -1,0 +1,52 @@
+/* Schrijf hier je CSS. */
+body{
+    background-color:#f0f4f8;
+    color: #334155;
+    font-family: Arial,sans-serif;
+    margin: auto;
+
+}
+header{
+    text-align: center;
+    background-color: #17324d;
+    color: white;
+    padding: 20px;
+}
+nav ul li{
+    text-align: center;
+    background-color: #244b6b;
+    padding: 10px;
+    list-style: none;
+    width:  32%;
+    display: inline-block;
+    margin: auto;
+    float: left;
+
+
+
+}
+li:hover{
+    background-color: #387c83;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+ul{
+    padding: 0;
+    margin: auto;
+}
+
+main{
+    align-content: center;
+    display: block;
+    border: 1px #cdb5e1 solid;
+    width: 500px;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: white;
+}
+.status full{
+    color: red;
+}
