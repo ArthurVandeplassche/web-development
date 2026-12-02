@@ -8,7 +8,17 @@ body {
     margin: 0 auto;
 }
 
-/* Top gebied */
+
+.content-row::after,
+.introduction::after,
+.gallery::after,
+.bottom::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+
 .top {
     height: 200px;
     text-align: center;
@@ -46,23 +56,23 @@ body {
     z-index: 2;
 }
 
-/* Middenlayout: main + news */
-.content-row {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-}
 
 .main {
+    float: left;
     width: 75%;
 }
 
-/* Introductiegebied */
+.news {
+    float: right;
+    width: calc(25% - 10px);
+    background-color: #dddddd;
+    border: 1px solid #999999;
+}
+
 .introduction {
     background-color: white;
     color: black;
     text-align: justify;
-    overflow: hidden;
 }
 
 .intro-logo {
@@ -84,19 +94,20 @@ body {
     font-style: italic;
 }
 
-/* Galerijgebied */
+
 .gallery {
     background-color: #999999;
-    padding: 20px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
+    padding-top: 20px;
+    padding-left: 20px;
 }
 
 .foto {
+    float: left;
     background-color: white;
     padding: 10px;
     border: 1px dashed #999999;
+    margin-right: 20px;
+    margin-bottom: 20px;
 }
 
 .foto img {
@@ -106,12 +117,6 @@ body {
     display: block;
 }
 
-/* Nieuwsgebied */
-.news {
-    width: 25%;
-    background-color: #dddddd;
-    border: 1px solid #999999;
-}
 
 .news-title {
     color: white;
@@ -127,6 +132,35 @@ body {
     font-size: 90%;
     padding-left: 10px;
     padding-right: 10px;
+}
+
+
+.bottom {
+    background-color: #666666;
+    color: white;
+    line-height: 2em;
+    padding: 20px 0;
+}
+
+.bottom-block {
+    float: left;
+    margin-left: 120px;
+}
+
+.bottom a {
+    color: white;
+}
+
+.bottom a:hover {
+    color: red;
+}
+
+
+.copyright {
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 10px 0;
 }
 
 /* Onderkant */
