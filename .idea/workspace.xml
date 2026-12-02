@@ -2,8 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="6eacea0d-f04b-4e15-a95a-2cde60ed142a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/labo 10/demo/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labo 10/demo/stylesheet/stylesheet.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/labo 9/Opdracht Airbus/stylesheet/stylesheet.css" beforeDir="false" afterPath="$PROJECT_DIR$/labo 9/Opdracht Airbus/stylesheet/stylesheet.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -13,8 +14,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -61,11 +62,11 @@
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 3\opdracht 11" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 10\demo\stylesheet" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 9\test" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 8\opdracht_cocktail_bar\stylesheet" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1_2" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1\images" />
-      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -91,7 +92,7 @@
       <workItem from="1793130197672" duration="10184000" />
       <workItem from="1794329519794" duration="5633000" />
       <workItem from="1794945011651" duration="27794000" />
-      <workItem from="1796150607629" duration="2521000" />
+      <workItem from="1796150607629" duration="2787000" />
     </task>
     <servers />
   </component>
