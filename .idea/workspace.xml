@@ -18,8 +18,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -66,11 +66,11 @@
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1_2" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 10\demo\stylesheet" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 9\test" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 8\opdracht_cocktail_bar\stylesheet" />
       <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1_2" />
-      <recent name="C:\Users\arthu\OneDrive - Hogeschool VIVES\Documenten\GitHub\web development\labo 7\opdracht_1\images" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -97,7 +97,7 @@
       <workItem from="1794329519794" duration="5633000" />
       <workItem from="1794945011651" duration="27794000" />
       <workItem from="1796150607629" duration="7343000" />
-      <workItem from="1796752821816" duration="2502000" />
+      <workItem from="1796752821816" duration="7891000" />
     </task>
     <servers />
   </component>
