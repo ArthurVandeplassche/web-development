@@ -63,9 +63,13 @@ a {
 }
 
 .container {
-/* flex-eigenschappen */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
 }
 
 .card {
-    /* flex-eigenschappen */
+    display: flex;
+    flex-direction: column;
 }
